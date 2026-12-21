@@ -1,0 +1,141 @@
+{
+  "year": 2024,
+  "total_minutes": 28791,
+  "top_songs": [
+    {
+      "song": "Why Did It Have To Be Me?",
+      "artist": "ABBA",
+      "plays": 37
+    },
+    {
+      "song": "Superdeli",
+      "artist": "Caloncho",
+      "plays": 25
+    },
+    {
+      "song": "Waterloo",
+      "artist": "ABBA",
+      "plays": 25
+    },
+    {
+      "song": "Does Your Mother Know",
+      "artist": "ABBA",
+      "plays": 25
+    },
+    {
+      "song": "Dancing Queen",
+      "artist": "ABBA",
+      "plays": 24
+    }
+  ],
+  "top_artists": [
+    {
+      "artist": "John Mayer",
+      "minutes": 1515
+    },
+    {
+      "artist": "The Killers",
+      "minutes": 1351
+    },
+    {
+      "artist": "The Beatles",
+      "minutes": 993
+    },
+    {
+      "artist": "ABBA",
+      "minutes": 965
+    },
+    {
+      "artist": "Howard Shore",
+      "minutes": 859
+    }
+  ],
+  "biggest_day": {
+    "date": "2024-03-01",
+    "minutes": 649
+  },
+  "monthly": [
+    {
+      "month": "2024-01",
+      "minutes": 4779,
+      "top_artist": "Howard Shore"
+    },
+    {
+      "month": "2024-02",
+      "minutes": 3211,
+      "top_artist": "The Killers"
+    },
+    {
+      "month": "2024-03",
+      "minutes": 2498,
+      "top_artist": "John Mayer"
+    },
+    {
+      "month": "2024-04",
+      "minutes": 1758,
+      "top_artist": "ABBA"
+    },
+    {
+      "month": "2024-05",
+      "minutes": 1503,
+      "top_artist": "Paul McCartney"
+    },
+    {
+      "month": "2024-06",
+      "minutes": 1726,
+      "top_artist": "The Killers"
+    },
+    {
+      "month": "2024-07",
+      "minutes": 878,
+      "top_artist": "John Mayer"
+    },
+    {
+      "month": "2024-08",
+      "minutes": 2668,
+      "top_artist": "The Killers"
+    },
+    {
+      "month": "2024-09",
+      "minutes": 2764,
+      "top_artist": "The Beatles"
+    },
+    {
+      "month": "2024-10",
+      "minutes": 3618,
+      "top_artist": "The Beatles"
+    },
+    {
+      "month": "2024-11",
+      "minutes": 3191,
+      "top_artist": "Kendrick Lamar"
+    },
+    {
+      "month": "2024-12",
+      "minutes": 196,
+      "top_artist": "Pink Floyd"
+    }
+  ],
+  "skip_rate_pct": 17.7,
+  "skip_rate_shuffle_on_pct": 20.6,
+  "skip_rate_shuffle_off_pct": 6.6,
+  "skip_rate_by_hour_utc": {
+    "0": 25.3,
+    "1": 18.6,
+    "2": 20.5,
+    "3": 16.1,
+    "4": 16.9,
+    "5": 7.8,
+    "6": 13.1,
+    "7": 10.8,
+    "15": 3.6,
+    "16": 10.9,
+    "17": 9.8,
+    "18": 8.1,
+    "19": 13.6,
+    "20": 15.0,
+    "21": 20.8,
+    "22": 29.4,
+    "23": 27.7
+  }
+}
