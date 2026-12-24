@@ -54,4 +54,4 @@ The timestamps are in UTC. The "biggest day" is **1 March** in UTC but **21 Febr
 
 Spotify Streaming History from the [Maven Analytics data playground](https://mavenanalytics.io/data-playground/spotify-streaming-history) (public domain).
 
-Inspired by Jess Ramos's series on how Spotify Wrapped is built.
+
